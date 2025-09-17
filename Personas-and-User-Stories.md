@@ -1,16 +1,16 @@
 ## Personas
 
-### Nancy Reddig
+### Professor Nancy Reddig
 
-Professor Reddig (61) teaches many of the courses relating to Information Systems.
+Professor Reddig teaches many of the courses relating to Information Systems.
 
-### Joe Bob
+### Dr. Jingwen Wang
 
-tbd
+Dr. Wang teaches a wide variety of CS courses.
 
-### Bob Joe
+### Dr. Peilong Li
 
-tbd
+Dr. Li is the instructor for several of the cybersecurity classes.
 
 ## User Stories
 
