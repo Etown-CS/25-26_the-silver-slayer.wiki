@@ -16,5 +16,16 @@ Desired Functionality:
 2.	Basic threat workflow
 3.	Custom alerts for specific kinds of threats
 4.	Custom detection features
+5.      Silver Slayer RPG network support
 
 Aspirational Functionality:
+
+
+
+Proof of Concept
+1.      Computers Set up
+2.      Virtual Machines set up
+3.      Lab Isolation
+4.      Software Installation on virtual machines
+5.      Network Set up
+6.      GVM scanners installed
