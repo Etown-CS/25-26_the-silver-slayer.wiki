@@ -20,8 +20,11 @@ Required Functionality:
   Incident testing needs to be documented what was done, and what we did to stop it.
 10.	Silver Slayer RPG made locally
   The silver slayer RPG training game should be running on a local machine
+
 10.1	Users should be able to open the game and load either at the start or where they left off
+
 10.2	Users should be able to go around the town and talk to NPCs
+
 10.3	Users should be able to solve cybersecurity related puzzles
 
 Desired Functionality:
