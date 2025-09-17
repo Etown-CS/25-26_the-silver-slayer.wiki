@@ -1,7 +1,7 @@
 
 Required Functionality:
 1.	Computers are set up
- Computers must be working, you can sign in to them, and use them to work on labs.
+- Computers must be working, you can sign in to them, and use them to work on labs.
 2.	Virtual machines set up
  Virtual machines for cybersecurity testing must be running, you need to be able to sign in to these as well, and run applications on them
 3.	Network set up
