@@ -9,7 +9,8 @@
 ## Table of Contents (The Game)
 
 1. Mechanics
-   - a
+   - tbd
 2. Characters
-   - Playable
+   - NPCs
+   - [Playable](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Playable-Characters)
    - Stats
