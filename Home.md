@@ -1,16 +1,16 @@
 # Welcome to The Silver Slayer wiki!
 
-## Table of Contents (Technical)
+### Table of Contents (Technical)
 
 1. [Engineering Requirements](https://github.com/Etown-CS/the-silver-slayer/wiki/Engineering-Requirements)
 2. [Personas and User Stories](https://github.com/Etown-CS/the-silver-slayer/wiki/Personas-and-User-Stories)
 3. [Project Description](https://github.com/Etown-CS/the-silver-slayer/wiki/Project-Description)
 
-## Table of Contents (The Game)
+### Table of Contents (The Game)
 
-1. Mechanics
-   - tbd
-2. Characters
+1. Characters
    - NPCs
    - [Playable](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Playable-Characters)
    - [Stats](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Stats)
+2. Mechanics
+3. [Items](https://github.com/Etown-CS/the-silver-slayer/wiki)
