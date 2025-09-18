@@ -13,4 +13,4 @@
 2. Characters
    - NPCs
    - [Playable](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Playable-Characters)
-   - Stats
+   - [Stats](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Stats)
