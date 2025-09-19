@@ -10,6 +10,7 @@
 
 1. Characters
    - NPCs
+   - [Enemies](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Enemies)
    - [Playable](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Playable-Characters)
    - [Stats](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Stats)
 2. [Items](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Items)
