@@ -13,4 +13,5 @@
    - [Playable](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Playable-Characters)
    - [Stats](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Stats)
 2. Mechanics
-3. [Items](https://github.com/Etown-CS/the-silver-slayer/wiki)
+3. [Locations](https://github.com/Etown-CS/the-silver-slayer/wiki/TSS:-Locations)
+4. [Items](https://github.com/Etown-CS/the-silver-slayer/wiki)
