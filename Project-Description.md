@@ -7,6 +7,8 @@ For this project, three students will construct a cybersecurity HomeLab. This la
 * Physical computers on various OSes.
 * Virtual machines.
 * A local network and one or more subnets.
+* USB Rubber Ducky and Duckyscript.
+* Bash and Git.
 
 ### Client
 
