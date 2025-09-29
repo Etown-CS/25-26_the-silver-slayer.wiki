@@ -1,16 +1,24 @@
 # Enemies
 People or creatures that are normally hostile towards the player.
 
+enemy ::== "-" name "(" (Location {", " Location}) ")" "[" HAD "]"
+
+HAD ::== Health ", " Attack ", " Defense
+
 ### Normal Enemies
 
-- Skeleton (Cave, Mine) [3, 1, 1]
+- Bug (Village, Lake, Mountain, Cave, Mine, Desert, Swamp) [3, 1, 0]
+- Eel (Lake, Swamp) [5, 3, 1]
+- Red|Green|Blue Flower (Lake, Desert, Swamp) [4, 2, 0]
+- Skeleton (Cave, Mine) [6, 2, 3]
+- Tumbler (Desert, Swamp) [8, 2, 2]
 
-### Cyber-based Enemies
+### Special Enemies
 
 - Bot Swarm (Lair) [30, 1, 20]
 - Cleanser (Lair) [1, 999, 0]
 - Mimic (Lair) [50, 0, 0]
-- RAT (Cave, Mine, Lair) [8, 12, 0]
+- RAT (Cave, Mine, Lair) [6, 10, 0]
 - Worm (Lair) [4, 1, 5]
 
 ### Bosses
