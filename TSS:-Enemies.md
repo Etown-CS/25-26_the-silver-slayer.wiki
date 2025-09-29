@@ -8,8 +8,10 @@ HAD ::== Health ", " Attack ", " Defense
 ### Normal Enemies
 
 - Bug (Village, Lake, Mountain, Cave, Mine, Desert, Swamp) [3, 1, 0]
+- Air|Liquid Cooler (Mountain) [4, 1, 4]
+- Dweller (Mine, Lair) [10, 4, 3]
 - Eel (Lake, Swamp) [5, 3, 1]
-- Red|Green|Blue Flower (Lake, Desert, Swamp) [4, 2, 0]
+- Red|Green|Blue Flower (Lake, Mountain, Desert, Swamp) [4, 2, 0]
 - Skeleton (Cave, Mine) [6, 2, 3]
 - Tumbler (Desert, Swamp) [8, 2, 2]
 
@@ -24,4 +26,4 @@ HAD ::== Health ", " Attack ", " Defense
 ### Bosses
 
 - Skeletony (Cave) [50, 5, 5]
-- The Silver Slayer (Lair)
+- The Silver Slayer (Lair) [?, ?, ?]
