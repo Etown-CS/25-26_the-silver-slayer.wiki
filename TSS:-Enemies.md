@@ -27,7 +27,8 @@ HAD ::== Health ", " Attack ", " Defense
 ### Special Enemies
 
 - Cyber Scorpion (Desert) [5, 9, 2]: Can sting and inflict status effects
-- Figment (Fracture) [1, 0, 0]: Causes status effects if its even real.
+- Dat Boi(aka:frog on unicycle) (Mountain) [6, 7, 0]: Rolls in on a unicycle with text "Oh shoot here come dat boi"
+- Figment (Fracture) [1, 0, 0]: Causes status effects if its even real
 - Glitch (Fracture) [x, x, x]: Has random (potentially negative) stats
 - Memory (Fracture) [15, 1, 0]: Often fades away on its own and can cause various status effects
 - Packet (Fracture) [5, 5, 2]: Tends to spawn in groups
