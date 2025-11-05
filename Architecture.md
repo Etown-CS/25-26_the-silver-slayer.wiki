@@ -1,5 +1,20 @@
 The Languages we are using in our project is, Java for most of the Silver Slayer game, C for the cave areas of the game to be used on Linux. For the documentation on the homelab, we are using React.js to build the website, and github pages to deploy the website. We aren't using any outside APIs, Libraries, or Services outside of this.
 
+For the etown homelab blog site documentation, we are using npm to run it locally and manage our packages.
+
+Contributions:
+
+1. Asher:
+
+   a. Helped set up the network, and install windows vista on a machine, as a weak point for the cybersecurity network. Installed GVM on the computers, plus java and things to run the silver slayer on.
+
+   b. Set up the homelab blog documentation, and provided a basic skeleton structure for the blog, and a re-usable component for thumbnails.
+
+   c. Worked on porting the game from Java over to C for a lite version of the game to run on linux computers.
+
+2. John:
+
+3. Martin:
 
 
 
@@ -7,7 +22,7 @@ The Languages we are using in our project is, Java for most of the Silver Slayer
 
 
 Right now, this is just copy paste from the Architecture Milestone Page.
-
+(DELETE THIS FROM FINAL PRODUCT)
 
 
     1.Frameworks, Libraries, and Tools Used
