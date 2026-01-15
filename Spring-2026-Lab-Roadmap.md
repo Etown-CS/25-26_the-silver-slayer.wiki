@@ -1,97 +1,117 @@
-# Key Lab Components
+# TSS SP26 Roadmap
 
-## Week 1
+### Week 1
 
-### Return from break
-we need to put ourselves back in the project so that we understand it again
+#### Return from break
+- We need to re-familiarize ourselves with the project so that we understand it again.
+- Make sure that we add any new ideas to the board so that they are not missed and we can update them bit by bit.
 
-### Add to the board
-Make sure that we add these things to the board so that they are not missed and we can update them bit by bit
+### Week 2
 
-## Week 2
+#### Lab Expansions
+- Over break a network card was acquired for the pfSense router. We need to install it.
+- Ensure that the Vista PC is on and accessible at least through RDP, but not the internet.
+- Possibly document these if they're big enough to post about.
 
-### Minor reconfiguration of router
-over break a network card was aquired for the pfsense router we need to install it
+#### First Game Integration
+- The first cybersecurity concept will be implemented into the game.
 
-### Put the Vista Machine on the network
-make sure that it is on and accessible through rdp at least, but not accessible from the internet.
+### Week 3
 
-### document
-Possibly document this if it is a big enough thing to post about
+#### Wuzah Server
+- We need to get another computer out of the pile that we have waiting and install a Linux distribution of choice to be our Wuzah server so that we can centralize our log reporting.
+- We need to write documentation in the blog/wiki about how to set up the Wuzah server.
 
-## Week 3
+#### Game Storyline Updates
+- 75% of the game story events will be written and added.
+- A method of tracking individual event completion will be added to save data.
 
-### Wuzah server
-We need to get another computer out of the pile that we have waiting, and install it with ubuntu or another linux distribution of choice to be our Wuzah server so that we can centralize our log reporting.
+### Week 4
 
-## Week 4
+#### Wuzah Clients
+- We also need to get all client computers to successfully sync to the server, which makes said server actually useful.
+- Write a short blog post about what went in to making this happen, or integrate into the previous post.
 
-### Document
-We need to write documentation in the log/wiki about how to set up the wuzah server, and the process of that
+#### Initial TSS Deployment
+- Attempt to run the game on all client computers to see how it interacts with Wazuh (if at all), and if there are any issues on specific machines.
 
-## Week 5
+### Week 5
 
-### Wuzah client
-We also need to get the client computers to successfully sync to the server, which makes it actually useful
+#### TSS Compatibility
+- Resolve any issues that arose from trying to run TSS on any specific computers.
+- Implement the SQL Injection puzzle/challenge.
 
-### Document
-Write a short blog post about what went in to making this happen.
+### Week 6
 
-## Week 6
+#### Active Directory
+- We need to research active directory on a Linux host, determine if that is feasible, and prep for installation.
 
-### Active Directory
-We need to research active directory on linux and see if that is feasible and prep for installation
+#### TSS Integrations
+- Analyze how TSS would interact with an active directory.
+- Implement phishing into the game (in some capacity; we're not going to make a real phishing program for anyone to play with).
 
-## Week 7
+### Week 7
 
-### Active Directory
-Implement the Active Directory Server
+#### Active Directory
+- Implement the Active Directory Server
+- Get all lab computers connected to the AD.
+- Document and post the process.
 
+### Week 8
 
-## Week 8
+#### Spring Break
+- Catch up on any leftover work.
+- Plan for the back half of the semester.
 
-### Document
-Write a blog post about the active directory server
+### Week 9
 
-## Week 9
+#### Research Group Policy
+- See if we can incorporate group policy on whatever systems that we are using.
+- Ensure that each of the multiple users on all computers are included.
 
-### Research Group Policy
-See if we can do that on whatever system that we are using.  
+#### Bloat
+- Incorporate bloatware, badware, and similar into TSS.
+- Give malware-based enemies their special abilities/effects.
 
-## Week 10
+### Week 10
 
-### Implement Group Policy
-If we found it feasible implement group policy for the end user machines that applies different permissions and features for different Objects
+#### Implement Group Policy
+- If possible, implement group policy (or equivalent) for end user machines to apply different permissions and features for different objects.
+- Simulate another security incident (preferably on the group policy system) and document results.
+- Write a blog post on what happened and how we accomplished everything.
 
-### Else do attack on network
-Simulate another security incident and document the results if the group policy is not feasible 
+### Week 11
 
-## Week 11
+#### CGame Integrations
+- Ensure seamless transition from Java to C, and vice-versa.
+- Incorporate a SSH-based puzzle/exploit.
+- Finish all major C features and ensure compatibility with lab computers.
 
-### Document Group Policy work
-write a blog post for the group policy
+### Week 12
 
-## Week 12
+#### Lab and TSS Fusion
+- Fully integrate TSS into the lab so that it can be played from within.
+- Create TSS cross-computer systems.
+- Document all of this.
 
-### Integrate the Game
-make the game integrated into the lab so that it can be played from it, and other features.
+### Week 13
 
-## Week 13
+#### Network-based Cybersecurity
+- Incorporate CSRF and XSS in some capacity.
+- Finalize all locations and events, if there are any left to include.
 
-### Document game integration
+### Week 14
 
-## Week 14
+#### Prep for Presentation
 
-### Prep for final presentation
+- Create slides, run through all of the lab and the game, and practice.
+- Finish any remaining documentation.
 
-Do slides, do a run through of all of the lab and the game
+### Stretch Goals
 
-## What is optional on the list
+- Simulating additional security events.
+- More cybersecurity concepts added to TSS.
 
-Simulating more Security Events (at least one will be required this semester after the wuzah server is set up).
-Group Policy and AD are optional but would be useful if they could be set up.
+## Final Product
 
-
-# Final Product
-
-The final product for the homelab should be whatever is there currently + a wuzah server connected to clients, an active directory if feasible, group policy if feasible, the vunerable endpoint, integration with the silver slayer training game, and everything documented so that the next people to take the cybersecurity lab can quickly take over the process, and improve/use the lab.
+The final product for the Homelab should be our current progress plus a Wuzah server and clients, an active directory, group policy, the vulnerable endpoint, integration with The Silver Slayer training game, and complete documentation so that the next team to take on the project can quickly take over the process and improve/use the lab.
