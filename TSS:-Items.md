@@ -12,6 +12,7 @@ Special items that may enable more opportunities.
 
 - Rock: Does nothing.
 - Diamond Pickaxe: Used to dig in the Mine.
+- Magic Key: Used to open a mysterious chest near the gate.
 
 ### Weapons
 Objects used for causing damage.
