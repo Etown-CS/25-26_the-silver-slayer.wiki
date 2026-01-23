@@ -18,6 +18,7 @@ Objects used for causing damage.
 
 - Wooden Club: Bonk.
 - Silver Sword: Very high damage.
+- Silver Spoon: Found in the village house. An early game weapon.
 
 ### Wearables
 Clothing, armor, or similar.
