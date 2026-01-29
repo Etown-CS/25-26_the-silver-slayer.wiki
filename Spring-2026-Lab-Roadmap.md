@@ -2,7 +2,7 @@
 
 ### Week 1
 
-#### Return from break
+#### Return from Break
 - We need to re-familiarize ourselves with the project so that we understand it again.
 - Make sure that we add any new ideas to the board so that they are not missed and we can update them bit by bit.
 
@@ -10,7 +10,6 @@
 
 #### Lab Expansions
 - Over break a network card was acquired for the pfSense router. We need to install it.
-- Ensure that the Vista PC is on and accessible at least through RDP, but not the internet.
 - Possibly document these if they're big enough to post about.
 
 #### First Game Integration
@@ -33,18 +32,18 @@
 - Write a short blog post about what went in to making this happen, or integrate into the previous post.
 
 #### Initial TSS Deployment
-- Attempt to run the game on all client computers to see how it interacts with Wazuh (if at all), and if there are any issues on specific machines.
+- Attempt to run the game on all client computers to see how it interacts with Wazuh (if at all), and if there are any issues on specific machines. If there are problems, fix them.
 
 ### Week 5
 
-#### TSS Compatibility
-- Resolve any issues that arose from trying to run TSS on any specific computers.
-- Implement the SQL Injection puzzle/challenge.
+#### TSS Expansions
+- Implement the SQL Injection puzzle/challenge and all malware/special enemies/abilities in Java.
+- Create a playable "vertical slice" of the C game.
 
 ### Week 6
 
 #### Active Directory
-- We need to research active directory on a Linux host, determine if that is feasible, and prep for installation.
+- Deploy a Linux based active directory via FreeIPA.
 
 #### TSS Integrations
 - Analyze how TSS would interact with an active directory.
@@ -52,9 +51,8 @@
 
 ### Week 7
 
-#### Active Directory
-- Implement the Active Directory Server
-- Get all lab computers connected to the AD.
+#### Group Policy
+- Use our AD system to implement some version of group policy.
 - Document and post the process.
 
 ### Week 8
@@ -65,52 +63,32 @@
 
 ### Week 9
 
-#### Research Group Policy
-- See if we can incorporate group policy on whatever systems that we are using.
-- Ensure that each of the multiple users on all computers are included.
+#### Incidents
+- Now that the lab has many features, simulate at least three more security incidents.
 
 #### Bloat
-- Incorporate bloatware, badware, and similar into TSS.
-- Give malware-based enemies their special abilities/effects.
+- Incorporate all cybersecurity integrations into TSS (Java & C).
 
 ### Week 10
 
-#### Implement Group Policy
-- If possible, implement group policy (or equivalent) for end user machines to apply different permissions and features for different objects.
-- Simulate another security incident (preferably on the group policy system) and document results.
-- Write a blog post on what happened and how we accomplished everything.
+#### Playable
+- Both the Java and C portions of the game should be playable standalone.
 
 ### Week 11
 
-#### CGame Integrations
+#### Unification
 - Ensure seamless transition from Java to C, and vice-versa.
-- Incorporate a SSH-based puzzle/exploit.
-- Finish all major C features and ensure compatibility with lab computers.
+- Install TSS into the lab so network features and the like are functional.
 
 ### Week 12
 
-#### Lab and TSS Fusion
-- Fully integrate TSS into the lab so that it can be played from within.
-- Create TSS cross-computer systems.
-- Document all of this.
+#### The Silver Slayer
+- Finish The Silver Slayer and the Github wiki.
+- Thoroughly playtest the game to uncover any remaining issues.
 
-### Week 13
+### Finale
 
-#### Network-based Cybersecurity
-- Incorporate CSRF and XSS in some capacity.
-- Finalize all locations and events, if there are any left to include.
-
-### Week 14
-
-#### Prep for Presentation
-
-- Create slides, run through all of the lab and the game, and practice.
-- Finish any remaining documentation.
-
-### Stretch Goals
-
-- Simulating additional security events.
-- More cybersecurity concepts added to TSS.
+The last few weeks of this project will be dedicated to putting the finishing touches on everything and preparing for the presentation at the end of the semester.
 
 ## Final Product
 
