@@ -1,9 +1,8 @@
 # Enemies
-People or creatures that are normally hostile towards the player.
+People or creatures that are typically hostile towards the player.
 
-enemy ::== "-" name "(" (Location {", " Location}) ")" "[" HAD "]"
-
-HAD ::== Health ", " Attack ", " Defense
+> [!NOTE]
+> As the game is actively being developed, this page may not be 100% accurate. For the most up-to-date information, check /game/src/Locations.java.
 
 ### Normal Enemies
 
@@ -21,7 +20,7 @@ HAD ::== Health ", " Attack ", " Defense
 - Red Flower (Village, Lake) [3, 3, 0]
 - Skeleton (Cave, Mine) [6, 2, 3]
 - Tumbler (Desert, Swamp) [8, 2, 2]
-- Waterlogged (Lake, Desert, Swamp) [7, 3, 4]
+- Waterlogged (Lake, Cave, Swamp) [7, 3, 4]
 - Yellow Flower (Mountain, Desert) [3, 3, 0]
 
 ### Special Enemies
