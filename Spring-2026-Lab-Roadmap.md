@@ -43,7 +43,7 @@
 ### Week 6
 
 #### Active Directory
-- Deploy a Linux based active directory via FreeIPA.
+- Deploy an active directory server via Windows Server 2019.
 
 #### TSS Integrations
 - Analyze how TSS would interact with an active directory.
@@ -67,7 +67,7 @@
 - Now that the lab has many features, simulate at least three more security incidents.
 
 #### Bloat
-- Incorporate all cybersecurity integrations into TSS (Java & C).
+- Incorporate as many cybersecurity integrations into TSS (Java & C) as possible.
 
 ### Week 10
 
