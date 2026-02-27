@@ -2,7 +2,7 @@
 People or creatures that are typically hostile towards the player.
 
 > [!NOTE]
-> As the game is actively being developed, this page may not be 100% accurate. For the most up-to-date information, check /game/src/Locations.java.
+> As the game is actively being developed, this page may not be 100% accurate. For the most up-to-date information, check /docs/tss.sql
 
 ### Normal Enemies
 
@@ -52,7 +52,7 @@ People or creatures that are typically hostile towards the player.
 
 - Village: First Guardian [10, 3, 2]
 - Desert: Firewall [60, 10, 5]
-- Fracture: DISCOMBOBULATOR [?, ?, ?] _(name should be said like a certain doctor)_
+- Fracture: DISCOMBOBU-INATOR [?, ?, ?] _(name should be said like a certain doctor)_
 - Lair: The Silver Slayer [?, ?, ?]
 
 ### Optional Bosses
